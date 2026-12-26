@@ -20,9 +20,9 @@ A simple notes application developed using Flutter and Dart.
 - Material 3
 
 ## Project Screenshots
-![Home Screen](screenshots/notes_screen)
-![Add Note](screenshots/Adding_notes.png)
-![Delete Note](screenshots/Deletion_confirmation.png)
+![Home Screen](screenshots/notes_screen.PNG)
+![Add Note](screenshots/Adding_notes.PNG)
+![Delete Note](screenshots/Deletion_confirmation.PNG)
 
 ## Installation
 
